@@ -1,5 +1,3 @@
-## Introduction
-
 The OJAI API library provides a standard for creating, reading, updating, and deleting unstructured, semi-structured, and structured data that resides in documents. OJAI documents are based on the JSON data model, supporting all data types that are natively supported by JSON and supporting a number of other data types in addition. 
 
 For this 1.0 release, uses of OJAI are restricted to the reference implementation that is included in the OJAI library and to MapR's implementation of OJAI for MapR-DB. The reason for this restriction is that OJAI does not yet provide means of creating connections to document stores.
